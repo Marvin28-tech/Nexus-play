@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:nexusplay_test;MODE=MySQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  flyway:
+    enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+app:
+  arena:
+    timezone: Asia/Kolkata
+    network-time-sync: false
+  auth:
+    dev-expose-otp: true
+    google-client-id: test-google-client-id.apps.googleusercontent.com
+  security:
+    auth-rate-limit-per-min: 500
+  payments:
+    frontend-url: http://localhost:5175
+    razorpay-key-id: rzp_test_demo_key
+    razorpay-key-secret: rzp_test_demo_secret
+    razorpay-webhook-secret: rzp_test_webhook_secret
+    stripe-secret-key: sk_test_demo_key
+    stripe-webhook-secret: whsec_test_demo_secret
